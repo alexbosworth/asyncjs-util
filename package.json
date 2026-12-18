@@ -10,6 +10,11 @@
   "dependencies": {
     "async": "3.2.6"
   },
+  "files": [
+    "get_maximum.js",
+    "index.js",
+    "return_result.js"
+  ],
   "keywords": [
     "asyncjs"
   ],
@@ -19,10 +24,10 @@
   "name": "asyncjs-util",
   "repository": {
     "type": "git",
-    "url": "https://github.com/alexbosworth/asyncjs-util.git"
+    "url": "git+https://github.com/alexbosworth/asyncjs-util.git"
   },
   "scripts": {
     "test": "node --experimental-test-coverage --test"
   },
-  "version": "1.2.13"
+  "version": "1.2.14"
 }
