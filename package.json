@@ -8,7 +8,7 @@
   },
   "description": "Asyncjs Utilities",
   "dependencies": {
-    "async": "3.2.4"
+    "async": "3.2.6"
   },
   "keywords": [
     "asyncjs"
@@ -22,7 +22,7 @@
     "url": "https://github.com/alexbosworth/asyncjs-util.git"
   },
   "scripts": {
-    "test": "npx nyc@15.1 node --experimental-test-coverage --test"
+    "test": "node --experimental-test-coverage --test"
   },
-  "version": "1.2.12"
+  "version": "1.2.13"
 }
